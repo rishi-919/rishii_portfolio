@@ -18,8 +18,8 @@ function App() {
       <About></About>
       <Work></Work>
       <Techstack></Techstack>
-      <Project></Project>
       <Acheivment></Acheivment>
+      <Project></Project>
       <Contact></Contact>
       <Footer></Footer>
     </>

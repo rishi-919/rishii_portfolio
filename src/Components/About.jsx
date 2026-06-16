@@ -2,7 +2,7 @@ import Header from "./header"
 function About(){
     return(
         <>
-        <section
+        <section  id="about"
   className="min-h-screen font-serif px-4 md:px-8 py-10 overflow-x-hidden"
   style={{
     background: `
@@ -37,7 +37,7 @@ function About(){
     </div>
 
     
-    <div className="w-full max-w-xl flex flex-wrap justify-center gap-4">
+    <div className="w-full max-w-xl flex flex-wrap justify-center gap-8">
 
       
       <div className="h-24 w-[140px] sm:w-[180px] bg-gray-100 rounded-xl p-3 flex flex-col items-center justify-center">

@@ -3,7 +3,7 @@ import { motion } from "motion/react"
 
 function Contact(){
     return(
-        <section className="min-h-screen font-serif " style={{
+        <section id="contact" className="min-h-screen font-serif " style={{
     background: `
       radial-gradient(ellipse at 70% 50%, #c7ddfa 0%, transparent 60%),
       radial-gradient(ellipse at 20% 80%, #d1eaff 0%, transparent 50%),

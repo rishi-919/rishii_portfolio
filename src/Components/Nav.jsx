@@ -11,12 +11,10 @@ function Nav(){
         <nav className="fixed w-full h-15 left-0 top-0 flex items-center justify-between px-6 py-4 backdrop-blur-md bg-white/80 z-10 font-mono">
 
         {/* Logo */}
-        <div className="text-xl font-bold flex items-center">
-          <img
-            src={logo}
-            alt="Logo"
-            style={{ width: "30px", height: "30px" }}
-          />
+        <div className="text-xl font-bold flex items-center ">
+         <div className="bg-gradient-to-r from-teal-400 to-blue-500 rounded-xl h-10 w-10 flex justify-center items-center text-white">
+           <span>R</span>
+         </div>
           <span className="bg-gradient-to-r from-teal-400 to-blue-500 bg-clip-text text-transparent font-bold ml-3">
             Rishii
           </span>

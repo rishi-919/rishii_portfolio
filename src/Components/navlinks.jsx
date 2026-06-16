@@ -1,15 +1,16 @@
 import { motion } from "motion/react"
 
-function Navlinks({name}){
+function Navlinks({name,href}){
     return(
-    <motion.li
+    <motion.a
   className="relative cursor-pointer w-fit"
   initial="initial"
   whileHover="hover"
   variants={{
     initial: { color: "gray" }, // default text color
-    hover: { color: "#22d3ee" },   // cyan-400
-  }}
+    hover: { color: "#22d3ee" },   // cyan-400 
+  }} 
+  href={href}
 >
  {name}
 
@@ -21,7 +22,7 @@ function Navlinks({name}){
     }}
     transition={{ duration: 0.2 }}
   />
-</motion.li>
+</motion.a>
 
     )
 }

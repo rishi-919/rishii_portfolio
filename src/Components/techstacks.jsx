@@ -3,7 +3,7 @@ import Icons from "./heroicons"
 function Techstack(){
     return (
         <>
-        <section className=" min-h-screen " style={{
+        <section   id="skill" className=" min-h-screen " style={{
     background: `
       radial-gradient(ellipse at 70% 50%, #c7ddfa 0%, transparent 80%),
       radial-gradient(ellipse at 20% 90%, #d1eaff 0%, transparent 70%),

@@ -2,7 +2,7 @@ import Header from "./header"
 import certimg from "../assets/Screenshot 2026-05-25 180346.png"
 function Acheivment(){
     return(
-        <section className="min-h-screen font-serif " style={{
+        <section id= "certificates" className="min-h-screen font-serif " style={{
     background: `
       radial-gradient(ellipse at 70% 50%, #c7ddfa 0%, transparent 60%),
       radial-gradient(ellipse at 20% 80%, #d1eaff 0%, transparent 50%),
