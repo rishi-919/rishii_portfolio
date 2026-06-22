@@ -1,5 +1,5 @@
 
-function Widcard({image,title,description,detail}) {
+function Widcard({image,title,description,detail,}) {
 
   return (
    

@@ -39,11 +39,17 @@ function Hero(){
                 
                <Icons link="mailto:rishisaurabh46@gmail.com"iconlink={<i className="fa-solid fa-envelope"></i>}/>
         </div>
-       <motion.div className="mt-7 w-52 h-14 bg-linear-to-r from-teal-400 to-blue-500 rounded-lg flex items-center justify-center cursor-pointer  " whileHover={{ scale: 1.1 }}>
-  <p className="text-white font-semibold text-sm">
-    Resume Download<i class="fa-solid fa-arrow-down"></i>
-  </p>
-</motion.div>
+      <motion.a
+  href="/resume.pdf"
+  whileHover={{ scale: 1.1 }}
+  whileTap={{ scale: 0.95 }}
+  className="mt-7 w-52 h-14 bg-linear-to-r from-teal-400 to-blue-500 rounded-lg flex items-center justify-center cursor-pointer shadow-lg"
+>
+  <span className="text-white font-semibold text-sm flex items-center gap-2">
+    Resume Download
+    <i className="fa-solid fa-arrow-down"></i>
+  </span>
+</motion.a>
 
         
 

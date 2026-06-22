@@ -1,5 +1,6 @@
 import Header from "./header"
 import travelstrip from "../assets/Screenshot 2026-06-07 122814.png"
+import chatbot from "../assets/chatbot.png"
 function Project(){
     return(
         <section id="projects" className="min-h-screen font-serif " style={{
@@ -74,7 +75,7 @@ Explore amazing destinations and handpicked accommodations with ease.
   {/* Image */}
   <div className="overflow-hidden">
     <img
-      src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000"
+      src={chatbot}
       alt="Project"
       className="h-40 w-full object-cover transition duration-700 group-hover:scale-110"
     />
