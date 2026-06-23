@@ -88,11 +88,11 @@ Explore amazing destinations and handpicked accommodations with ease.
     </span>
 
     <h2 className="mt-3 text-lg font-bold text-black">
-      AI Interview Platform
+      AI Chatbot
     </h2>
 
     <p className="mt-2 text-sm text-gray-400 leading-relaxed">
-      AI-powered mock interview platform with instant feedback and progress tracking.
+      Ai ChatBot powered by Gemini Text Generation API with real AI responses..
     </p>
 
     {/* Tech Stack */}
