@@ -26,7 +26,7 @@ function Contact(){
                     <i class="fa-brands fa-linkedin"></i>
                 </div>
                 <p className="font-bold ">Linkdin</p>
-                <p className="text-xs text-gray-500">rishi-saurabh-307bba226</p>
+                <p className="text-xs text-gray-500">rishi-saurabh-919r</p>
                 <p className="text-xs text-gray-500">Connect with me professionally.</p>
             </div>
             <div className="h-32 w-48 bg-amber-50 rounded-xl flex justify-center items-center flex-col">

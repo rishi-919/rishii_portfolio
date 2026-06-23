@@ -16,7 +16,7 @@ function Footer(){
                <Icons link="https://github.com/rishi-919/"iconlink={<i className="fa-brands fa-github"></i>}/>
                 
                 
-                <Icons link="https://www.linkedin.com/in/rishi-saurabh-307bba226/"iconlink={<i className="fa-brands fa-linkedin"></i>}/>
+                <Icons link="https://www.linkedin.com/in/rishi-saurabh-919r/"iconlink={<i className="fa-brands fa-linkedin"></i>}/>
                
                 <Icons link={"https://leetcode.com/u/eEiCNFFenI/"} iconlink={  <i class="fa-brands fa-leetcode"></i>}></Icons>
                 
